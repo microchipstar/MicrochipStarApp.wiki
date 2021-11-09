@@ -7,4 +7,5 @@ Persona and UI Flow:https://miro.com/app/board/o9J_llVBrTk=/?invite_link_id=8843
 process
 
 Process
-Jira : https://rachapol.atlassian.net/jira/software/projects/MIC/boards/2
+
+Jira: https://rachapol.atlassian.net/jira/software/projects/MIC/boards/2
