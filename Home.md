@@ -1,4 +1,4 @@
-product
+Product
 
 Persona and UI Flow:https://miro.com/app/board/o9J_llVBrTk=/?invite_link_id=884394619047
 
@@ -6,4 +6,5 @@ Persona and UI Flow:https://miro.com/app/board/o9J_llVBrTk=/?invite_link_id=8843
 - ใช้ JMeter ในการทดสอบประสิทธิภาพของซอฟต์แวร์
 process
 
+Process
 Jira : https://rachapol.atlassian.net/jira/software/projects/MIC/boards/2
