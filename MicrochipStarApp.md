@@ -13,6 +13,8 @@ Persona and UI Flow:https://miro.com/app/board/o9J_llVBrTk=/?invite_link_id=8843
 
 - ใช้ Junit ในการทดสอบการจัดการและความถูกต้องของฟังชั่นและตรวจสอบความผิดพลาดของการซื้อสินค้าและการเพิ่ม employee
 - ใช้ JMeter ในการทดสอบประสิทธิภาพของซอฟต์แวร์
+
+![](https://github.com/microchipstar/MicrochipStarApp/blob/main/wikiImage/jm.PNG)
 process
 
 Process
