@@ -3,10 +3,10 @@ Product
 Persona and UI Flow:https://miro.com/app/board/o9J_llVBrTk=/?invite_link_id=884394619047
 - Persona
 
-![](https://github.com/microchipstar/MicrochipStarApp/blob/main/wikiImage/pa_1.PNG)
+![](https://github.com/microchipstar/MicrochipStarApp/blob/main/wikiImage/pan_1.PNG)
 
 
-![](https://github.com/microchipstar/MicrochipStarApp/blob/main/wikiImage/pa_2.PNG)
+![](https://github.com/microchipstar/MicrochipStarApp/blob/main/wikiImage/pan_2.PNG)
 - UI Flow
 
 ![](https://github.com/microchipstar/MicrochipStarApp/blob/main/wikiImage/UIFlow.png)
